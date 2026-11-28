@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>winemap atlas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a study atlas
+   IDEA a printed wine atlas: thumb index of regions down the edge, plates on cream paper
+   PICTURE the rendered map plate itself, as large as the screen allows
+   COLOUR paper #FBF8F2, ink #2E2A26, claret #8E3B5B leading, sea #D6E6EE support
+   TYPE Fira Sans 800 display + Fira Sans text (the maps' own face)
+   LAYOUT laptop: title row, thumb-index column left, plate right; phone: title, plate, scrolling region chips, then search */
+:root{color-scheme:light dark;--bg:light-dark(#FBF8F2,#1b1714);--ink:light-dark(#2E2A26,#efe8de);--mut:light-dark(#6f675d,#b3a99c);--wine:light-dark(#8E3B5B,#e08aa8);--sea:light-dark(#D6E6EE,#22313a);--line:light-dark(#e4dccd,#3a322b);--card:light-dark(#ffffff,#241f1b)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Fira Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1400px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px;margin-bottom:18px}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0}
+h1 span{color:var(--wine)}
+header p{margin:0;color:var(--mut);max-width:52ch}
+header a{color:var(--wine)}
+.atlas{display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px;align-items:start}
+nav{position:sticky;top:12px;max-height:calc(100svh - 24px);overflow-y:auto;border-right:1px solid var(--line);padding-right:12px}
+nav h3{font-size:13px;font-weight:600;color:var(--mut);margin:14px 0 4px}
+nav h3:first-child{margin-top:0}
+nav button{display:block;width:100%;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:none;border:0;border-radius:6px;padding:6px 10px;cursor:pointer;min-height:36px}
+nav button:hover{background:var(--line)}
+nav button[aria-current=true]{background:var(--wine);color:var(--bg);font-weight:600}
+nav button:focus-visible,.res button:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
+.plate{background:#FBF8F2;border:1px solid var(--line);border-radius:4px;box-shadow:0 1px 0 var(--line);overflow:hidden}
+.plate img{display:block;width:100%;aspect-ratio:16/9;height:auto}
+.cap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-top:12px}
+.cap .keys{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mut)}
+.cap .keys i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.step{display:flex;gap:8px}
+.step button,.chip{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px;white-space:nowrap}
+.step button:hover{border-color:var(--wine)}
+.chips{display:none}
+.find{background:var(--sea)}
+.find h2{font-size:clamp(26px,3vw,34px);line-height:1.1;letter-spacing:-.02em;margin:0 0 4px}
+.find .lead{margin:0 0 16px;color:var(--mut)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.bar input,.bar select{font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--mut);border-radius:8px;background:var(--card);color:var(--ink)}
+.bar input{flex:1 1 260px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:start}
+.res{background:var(--card);border-radius:8px;max-height:520px;overflow-y:auto}
+.res button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;width:100%;text-align:left;font:inherit;font-size:15px;background:none;color:var(--ink);border:0;border-bottom:1px solid var(--line);padding:10px 14px;cursor:pointer}
+.res button:hover,.res button[aria-current=true]{background:color-mix(in srgb,var(--wine) 12%,transparent)}
+.res small{color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+.res .none{padding:14px;color:var(--mut)}
+.detail{background:var(--card);border-radius:8px;padding:20px 22px;position:sticky;top:12px}
+.detail h3{font-size:26px;line-height:1.1;letter-spacing:-.02em;margin:0 0 4px}
+.detail .meta{color:var(--mut);margin:0 0 14px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:12px;margin-bottom:16px}
+.figs div{border-top:3px solid var(--wine);padding-top:6px}
+.figs b{display:block;font-size:24px;font-weight:600;white-space:nowrap}
+.figs span{font-size:13px;color:var(--mut)}
+.grapes{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+.grapes span{font-size:14px;border-radius:999px;padding:3px 10px;background:var(--line)}
+.grapes .N{background:#C8586A;color:#fff}
+.grapes .B{background:#E8C85A;color:#2E2A26}
+.grapes .G,.grapes .Rs,.grapes .Rg{background:#EFA7A0;color:#2E2A26}
+.detail h4{font-size:15px;margin:0}
+.onmaps{display:flex;flex-wrap:wrap;gap:8px}
+.onmaps .chip{border-color:var(--wine);color:var(--wine)}
+footer{font-size:13px;color:var(--mut)}
+@media(max-width:820px){.atlas{grid-template-columns:minmax(0,1fr)}nav{display:none}.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;margin-bottom:6px}.chip[aria-current=true]{background:var(--wine);color:var(--bg);border-color:var(--wine)}.two{grid-template-columns:minmax(0,1fr)}.detail{position:static}.res{max-height:340px}}
+@media(prefers-reduced-motion:no-preference){.plate img{transition:opacity .25s}.plate img.fade{opacity:.25}}
+</style>
+</head>
+<body>
+
+<div class="band"><div class="wrap">
+  <header>
+    <h1>winemap <span>atlas</span></h1>
+    <p>35 maps drawn from the legal boundaries of every EU wine PDO and US AVA. <a href="https://github.com/AirDropFortheMOON21312/winemap">Source on GitHub</a></p>
+  </header>
+  <div class="atlas">
+    <nav id="nav" aria-label="Regions"></nav>
+    <main>
+      <div class="chips" id="chips"></div>
+      <div class="plate"><img id="map" alt="" width="1333" height="750"></div>
+      <div class="cap">
+        <div class="keys" id="keys"></div>
+        <div class="step"><button id="prev" aria-label="Previous map">← Previous</button><button id="next" aria-label="Next map">Next →</button></div>
+      </div>
+    </main>
+  </div>
+</div></div>
+
+<section class="band find"><div class="wrap">
+  <h2>Look up any appellation</h2>
+  <p class="lead" id="count">Permitted grapes, maximum yield and area, from the EU product specifications.</p>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Try Barolo, Santorini, Pauillac…" aria-label="Search appellations" autocomplete="off">
+    <select id="cc" aria-label="Country"><option value="">All countries</option></select>
+  </div>
+  <div class="two">
+    <div class="res" id="res"><div class="none">Loading appellations…</div></div>
+    <div class="detail" id="detail"></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">Boundaries: EU wine PDOs, Candiago et al. 2022 (CC BY 4.0) · US AVAs, UC Davis (CC0) · Natural Earth. PDO boundaries follow municipal borders, not vineyard plots.</div></footer>
+
+<script>
+{
+const CN={AT:'Austria',AU:'Australia',CL:'Chile & Argentina',DE:'Germany',ES:'Spain',FR:'France',GR:'Greece',HU:'Hungary',IT:'Italy',NZ:'New Zealand',PT:'Portugal',US:'United States',ZA:'South Africa',BE:'Belgium',BG:'Bulgaria',CY:'Cyprus',CZ:'Czechia',DK:'Denmark',GB:'United Kingdom',HR:'Croatia',LU:'Luxembourg',MT:'Malta',NL:'Netherlands',RO:'Romania',SI:'Slovenia',SK:'Slovakia'};
+const COLOUR={N:'red',B:'white',G:'grey',Rs:'pink',Rg:'red-grey'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[-\/]/g,' ');
+const $=id=>document.getElementById(id);
+let P=[],A=[],cur=0,sel=null;
+
+function show(i){
+  cur=(i+P.length)%P.length;const p=P[cur],img=$('map');
+  img.classList.add('fade');img.onload=()=>img.classList.remove('fade');
+  img.src='maps/'+p.k+'.jpg';img.alt='Map of '+p.t+': '+p.s;
+  $('keys').innerHTML='<b style="color:var(--ink)">'+esc(p.t)+'</b>'+p.g.map(([l,c])=>'<span><i style="background:'+esc(c)+'"></i>'+esc(l)+'</span>').join('');
+  document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-current',b.dataset.k===p.k));
+  const chip=document.querySelector('.chip[data-k="'+p.k+'"]');if(chip)chip.scrollIntoView({block:'nearest',inline:'center'});
+  if(location.hash!=='#'+p.k)history.replaceState(null,'','#'+p.k);
+}
+function fromHash(){const i=P.findIndex(p=>'#'+p.k===location.hash);show(i<0?0:i)}
+
+function renderNav(){
+  const by={};P.forEach((p,i)=>(by[p.c]=by[p.c]||[]).push([p,i]));
+  $('nav').innerHTML=Object.entries(by).map(([c,ps])=>'<h3>'+esc(CN[c]||c)+'</h3>'+ps.map(([p,i])=>'<button data-k="'+p.k+'" data-i="'+i+'">'+esc(p.t)+'</button>').join('')).join('');
+  $('chips').innerHTML=P.map((p,i)=>'<button class="chip" data-k="'+p.k+'" data-i="'+i+'">'+esc(p.t)+'</button>').join('');
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){show(+b.dataset.i);if(b.closest('.detail'))$('map').scrollIntoView({behavior:'smooth',block:'center'})}});
+$('prev').onclick=()=>show(cur-1);$('next').onclick=()=>show(cur+1);
+document.addEventListener('keydown',e=>{if(e.target.matches('input,select'))return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+addEventListener('hashchange',fromHash);
+
+function search(){
+  const q=norm($('q').value.trim()),cc=$('cc').value;
+  let hits=A.filter(a=>(!cc||a.c===cc)&&(!q||a.k.includes(q)));
+  hits.sort((x,y)=>q?(x.k.startsWith(q)?0:1)-(y.k.startsWith(q)?0:1)||x.n.localeCompare(y.n):y.m.length-x.m.length||x.n.localeCompare(y.n));
+  const shown=hits.slice(0,60);
+  $('res').innerHTML=shown.length?shown.map(a=>'<button data-a="'+A.indexOf(a)+'" aria-current="'+(a===sel)+'"><span>'+esc(a.n)+'</span><small>'+esc(a.c)+' · '+Math.round(a.a).toLocaleString('en')+' km²</small></button>').join('')+(hits.length>60?'<div class="none">'+(hits.length-60)+' more, refine the search</div>':''):'<div class="none">No appellation matches “'+esc($('q').value)+'”.</div>';
+  if(!sel||!shown.includes(sel))detail(shown[0]);
+}
+function detail(a){
+  sel=a||null;const d=$('detail');
+  if(!a){d.innerHTML='<p class="meta">Pick an appellation from the list.</p>';return}
+  document.querySelectorAll('[data-a]').forEach(b=>b.setAttribute('aria-current',+b.dataset.a===A.indexOf(a)));
+  const red=a.v.filter(v=>v[1]==='N').length,white=a.v.filter(v=>v[1]==='B').length;
+  d.innerHTML='<h3>'+esc(a.n)+'</h3><p class="meta">'+esc(CN[a.c]||a.c)+(a.t?' · '+esc(a.t):'')+'</p>'+
+    '<div class="figs"><div><b>'+Math.round(a.a).toLocaleString('en')+' km²</b><span>area inside the boundary</span></div>'+
+    (a.y?'<div><b>'+esc(a.y)+' hl/ha</b><span>maximum yield</span></div>':'')+
+    (a.v.length?'<div><b>'+a.v.length+'</b><span>permitted grapes · '+red+' red, '+white+' white</span></div>':'')+'</div>'+
+    (a.v.length?'<h4>Permitted grapes</h4><div class="grapes">'+a.v.map(([g,c])=>'<span class="'+esc(c)+'" title="'+esc(COLOUR[c]||c)+'">'+esc(g)+'</span>').join('')+'</div>':(a.c==='US'?'<p class="meta">AVAs define geography only; US rules set no grape list or yield.</p>':''))+
+    (a.m.length?'<h4>On these maps</h4><div class="onmaps" style="margin-top:6px">'+a.m.map(k=>{const i=P.findIndex(p=>p.k===k);return '<button class="chip" data-i="'+i+'">'+esc(P[i].t)+'</button>'}).join('')+'</div>':'');
+}
+$('res').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)detail(A[+b.dataset.a])});
+$('q').addEventListener('input',search);$('cc').addEventListener('change',search);
+
+fetch('presets.json').then(r=>r.json()).then(p=>{P=p;renderNav();fromHash()}).then(()=>fetch('appellations.json')).then(r=>r.json()).then(a=>{
+  A=a.map(x=>(x.k=norm(x.n),x));
+  const ccs=[...new Set(A.map(x=>x.c))].sort((x,y)=>(CN[x]||x).localeCompare(CN[y]||y));
+  $('cc').innerHTML+=ccs.map(c=>'<option value="'+c+'">'+esc(CN[c]||c)+'</option>').join('');
+  $('count').textContent=A.length.toLocaleString('en')+' appellations in '+ccs.length+' countries. Permitted grapes, maximum yield and area from the EU product specifications.';
+  $('q').value='Barolo';search();
+}).catch(()=>{$('res').innerHTML='<div class="none">Could not load the data.</div>'});
+}
+</script>
+</body>
+</html>

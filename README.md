@@ -6,6 +6,8 @@ Most wine maps online are hand-drawn approximations. `winemap` draws from the re
 all **1,177 EU wine PDOs** (AOC, DOC/DOCG, DO, ΠΟΠ…) in 25 countries and every **US AVA**. The base layer of
 coastlines, rivers, lakes and cities comes from Natural Earth. Everything is bundled, so it works offline.
 
+**[Try the online atlas →](https://airdropforthemoon21312.github.io/winemap/)** Browse all 35 maps and look up any of 1,453 appellations.
+
 | | |
 |---|---|
 | ![Bordeaux](gallery/bordeaux.png) | ![Côte d'Or](gallery/cote-dor.png) |
