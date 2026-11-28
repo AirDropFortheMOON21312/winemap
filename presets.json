@@ -1,0 +1,3231 @@
+{
+ "bordeaux": {
+  "title": "Bordeaux",
+  "subtitle": "Left and Right Bank · France",
+  "bbox": [
+   -1.25,
+   44.35,
+   0.35,
+   45.6
+  ],
+  "countries": [
+   "FR"
+  ],
+  "focus_iso": [
+   "FR"
+  ],
+  "inset_note": "SW France, where the Garonne and Dordogne form the Gironde",
+  "background": [
+   "Bordeaux"
+  ],
+  "rivers": [
+   "Garonne",
+   "Dordogne",
+   "Gironde"
+  ],
+  "cities": [
+   "Bordeaux",
+   {
+    "name": "Libourne",
+    "lon": -0.2417,
+    "lat": 44.9153
+   }
+  ],
+  "texts": [
+   {
+    "lon": -1.12,
+    "lat": 44.62,
+    "text": "Atlantic\nOcean",
+    "size": 10
+   },
+   {
+    "lon": -0.85,
+    "lat": 44.42,
+    "text": "Landes forest",
+    "size": 8.5
+   },
+   {
+    "lon": -0.93,
+    "lat": 45.42,
+    "text": "Gironde",
+    "size": 8.5,
+    "rotation": -58,
+    "color": "#3F7FA8"
+   }
+  ],
+  "alias": {
+   "Moulis / Moulis-en-Médoc": "Moulis",
+   "Bourg / Côtes de Bourg / Bourgeais": "Côtes de Bourg",
+   "Saint-Emilion": "St-Émilion",
+   "Montagne-Saint-Emilion": "Montagne",
+   "Lussac Saint-Emilion": "Lussac",
+   "Puisseguin Saint-Emilion": "Puisseguin",
+   "Saint-Georges-Saint-Emilion": "St-Georges",
+   "Listrac-Médoc": "Listrac"
+  },
+  "groups": [
+   {
+    "label": "Médoc & Haut-Médoc",
+    "color": "red3",
+    "regions": [
+     "Médoc",
+     "Haut-Médoc"
+    ]
+   },
+   {
+    "label": "Left Bank communal AOCs",
+    "color": "red4",
+    "regions": [
+     "Saint-Estèphe",
+     "Pauillac",
+     "Saint-Julien",
+     "Margaux",
+     "Listrac-Médoc",
+     "Moulis / Moulis-en-Médoc"
+    ]
+   },
+   {
+    "label": "Graves & Pessac-Léognan",
+    "color": "red5",
+    "regions": [
+     "Graves",
+     "Pessac-Léognan"
+    ]
+   },
+   {
+    "label": "Sauternes & Barsac",
+    "color": "sweet",
+    "regions": [
+     "Sauternes",
+     "Barsac"
+    ]
+   },
+   {
+    "label": "Entre-Deux-Mers",
+    "color": "white2",
+    "regions": [
+     "Entre-deux-Mers"
+    ]
+   },
+   {
+    "label": "Saint-Émilion & satellites",
+    "color": "red2",
+    "regions": [
+     "Saint-Emilion",
+     "Montagne-Saint-Emilion",
+     "Lussac Saint-Emilion",
+     "Puisseguin Saint-Emilion",
+     "Saint-Georges-Saint-Emilion"
+    ]
+   },
+   {
+    "label": "Pomerol & Fronsac",
+    "color": "red6",
+    "regions": [
+     "Pomerol",
+     "Fronsac"
+    ]
+   },
+   {
+    "label": "Côtes (Blaye, Bourg, Castillon…)",
+    "color": "rose",
+    "regions": [
+     "Côtes de Bordeaux",
+     "Côtes de Blaye",
+     "Bourg / Côtes de Bourg / Bourgeais"
+    ],
+    "labels": "group",
+    "short": "Côtes de Bordeaux"
+   }
+  ]
+ },
+ "burgundy": {
+  "title": "Burgundy",
+  "subtitle": "From Chablis to the Mâconnais · France",
+  "bbox": [
+   3.45,
+   46.2,
+   5.25,
+   47.95
+  ],
+  "countries": [
+   "FR"
+  ],
+  "focus_iso": [
+   "FR"
+  ],
+  "inset_note": "Eastern France; 200 km north to south",
+  "background": [
+   "Bourgogne"
+  ],
+  "rivers": [
+   "Saône",
+   "Yonne"
+  ],
+  "cities": [
+   "Dijon",
+   {
+    "name": "Auxerre",
+    "lon": 3.567,
+    "lat": 47.798
+   },
+   {
+    "name": "Beaune",
+    "lon": 4.84,
+    "lat": 47.025
+   },
+   {
+    "name": "Chalon-sur-Saône",
+    "lon": 4.853,
+    "lat": 46.781
+   },
+   {
+    "name": "Mâcon",
+    "lon": 4.833,
+    "lat": 46.307
+   }
+  ],
+  "groups": [
+   {
+    "label": "Chablis",
+    "color": "white1",
+    "regions": [
+     "Chablis",
+     "Petit Chablis",
+     "Chablis grand cru"
+    ],
+    "labels": "group",
+    "short": "Chablis"
+   },
+   {
+    "label": "Côte de Nuits",
+    "color": "red4",
+    "labels": "group",
+    "short": "Côte de Nuits",
+    "regions": [
+     "Gevrey-Chambertin",
+     "Chambolle-Musigny",
+     "Vosne-Romanée",
+     "Nuits-Saint-Georges",
+     "Morey-Saint-Denis",
+     "Vougeot",
+     "Fixin",
+     "Marsannay",
+     "Côte de Nuits-Villages / Vins fins de la Côte de Nuits"
+    ]
+   },
+   {
+    "label": "Côte de Beaune",
+    "color": "red3",
+    "labels": "group",
+    "short": "Côte de Beaune",
+    "regions": [
+     "Aloxe-Corton",
+     "Savigny-lès-Beaune",
+     "Beaune",
+     "Pommard",
+     "Volnay",
+     "Meursault",
+     "Puligny-Montrachet",
+     "Chassagne-Montrachet",
+     "Santenay"
+    ]
+   },
+   {
+    "label": "Côte Chalonnaise",
+    "color": "rose",
+    "labels": "group",
+    "short": "Côte Chalonnaise",
+    "regions": [
+     "Rully",
+     "Mercurey",
+     "Givry",
+     "Montagny"
+    ]
+   },
+   {
+    "label": "Mâconnais",
+    "color": "white3",
+    "labels": "group",
+    "short": "Mâconnais",
+    "regions": [
+     "Mâcon",
+     "Pouilly-Fuissé",
+     "Saint-Véran",
+     "Pouilly-Loché",
+     "Pouilly-Vinzelles"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "cote-dor": {
+  "title": "Côte d'Or",
+  "subtitle": "Côte de Nuits & Côte de Beaune · Burgundy",
+  "bbox": [
+   4.6,
+   46.88,
+   5.08,
+   47.345
+  ],
+  "countries": [
+   "FR"
+  ],
+  "focus_iso": [
+   "FR"
+  ],
+  "inset_note": "The 'golden slope', between Dijon and Santenay",
+  "rivers": [
+   "Saône"
+  ],
+  "cities": [
+   "Dijon",
+   {
+    "name": "Beaune",
+    "lon": 4.84,
+    "lat": 47.025
+   }
+  ],
+  "alias": {
+   "Côte de Nuits-Villages / Vins fins de la Côte de Nuits": "Côte de Nuits-Villages"
+  },
+  "groups": [
+   {
+    "label": "Côte de Nuits: Pinot Noir villages",
+    "color": "red4",
+    "regions": [
+     "Marsannay",
+     "Fixin",
+     "Gevrey-Chambertin",
+     "Morey-Saint-Denis",
+     "Chambolle-Musigny",
+     "Vougeot",
+     "Vosne-Romanée",
+     "Nuits-Saint-Georges"
+    ]
+   },
+   {
+    "label": "Côte de Beaune: Pinot Noir villages",
+    "color": "red3",
+    "regions": [
+     "Aloxe-Corton",
+     "Savigny-lès-Beaune",
+     "Beaune",
+     "Pommard",
+     "Volnay",
+     "Santenay"
+    ]
+   },
+   {
+    "label": "Côte de Beaune: Chardonnay villages",
+    "color": "white1",
+    "regions": [
+     "Meursault",
+     "Puligny-Montrachet",
+     "Chassagne-Montrachet"
+    ]
+   }
+  ]
+ },
+ "beaujolais": {
+  "title": "Beaujolais",
+  "subtitle": "The 10 Gamay Crus · France",
+  "bbox": [
+   4.45,
+   45.9,
+   4.85,
+   46.3
+  ],
+  "countries": [
+   "FR"
+  ],
+  "focus_iso": [
+   "FR"
+  ],
+  "inset_note": "South of Burgundy, north of Lyon",
+  "background": [
+   "Beaujolais"
+  ],
+  "rivers": [
+   "Saône"
+  ],
+  "cities": [
+   {
+    "name": "Villefranche",
+    "lon": 4.72,
+    "lat": 45.99
+   }
+  ],
+  "groups": [
+   {
+    "label": "Most structured Crus",
+    "color": "red4",
+    "regions": [
+     "Moulin-à-Vent",
+     "Morgon",
+     "Chénas",
+     "Juliénas"
+    ]
+   },
+   {
+    "label": "Most aromatic, lighter Crus",
+    "color": "red3",
+    "regions": [
+     "Fleurie",
+     "Chiroubles",
+     "Saint-Amour",
+     "Régnié",
+     "Brouilly",
+     "Côte de Brouilly"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "loire": {
+  "title": "Loire Valley",
+  "subtitle": "From the Atlantic to Sancerre · France",
+  "bbox": [
+   -2.1,
+   46.7,
+   3.15,
+   47.75
+  ],
+  "countries": [
+   "FR"
+  ],
+  "focus_iso": [
+   "FR"
+  ],
+  "inset_note": "France's longest river: from maritime to continental climate",
+  "rivers": [
+   "Loire",
+   "Vienne",
+   "Cher",
+   "Indre",
+   "Loir"
+  ],
+  "cities": [
+   "Nantes",
+   "Angers",
+   "Tours",
+   "Orléans",
+   {
+    "name": "Saumur",
+    "lon": -0.077,
+    "lat": 47.26
+   }
+  ],
+  "alias": {
+   "Muscadet Sèvre et Maine": "Muscadet Sèvre-et-Maine",
+   "Pouilly-Fumé / Blanc Fumé de Pouilly": "Pouilly-Fumé",
+   "Saint-Nicolas-de-Bourgueil": "St-Nicolas"
+  },
+  "hide_labels": [
+   "Muscadet"
+  ],
+  "groups": [
+   {
+    "label": "Pays Nantais",
+    "color": "white2",
+    "regions": [
+     "Muscadet",
+     "Muscadet Sèvre et Maine"
+    ]
+   },
+   {
+    "label": "Anjou-Saumur: sweet Chenin",
+    "color": "sweet",
+    "regions": [
+     "Coteaux du Layon",
+     "Bonnezeaux",
+     "Quarts de Chaume"
+    ]
+   },
+   {
+    "label": "Anjou-Saumur & Touraine: dry/sparkling Chenin",
+    "color": "white1",
+    "regions": [
+     "Savennières",
+     "Vouvray",
+     "Montlouis-sur-Loire"
+    ]
+   },
+   {
+    "label": "Cabernet Franc",
+    "color": "red3",
+    "regions": [
+     "Saumur-Champigny",
+     "Chinon",
+     "Bourgueil",
+     "Saint-Nicolas-de-Bourgueil"
+    ]
+   },
+   {
+    "label": "Central Vineyards",
+    "color": "white4",
+    "regions": [
+     "Sancerre",
+     "Pouilly-Fumé / Blanc Fumé de Pouilly",
+     "Menetou-Salon",
+     "Quincy",
+     "Reuilly"
+    ]
+   }
+  ]
+ },
+ "alsace": {
+  "title": "Alsace",
+  "subtitle": "In the rain shadow of the Vosges · France",
+  "bbox": [
+   7.0,
+   47.7,
+   7.7,
+   48.7
+  ],
+  "countries": [
+   "FR"
+  ],
+  "focus_iso": [
+   "FR"
+  ],
+  "inset_note": "Eastern France, on the German border",
+  "rivers": [
+   "Rhine",
+   "Ill"
+  ],
+  "cities": [
+   "Strasbourg",
+   "Colmar",
+   "Mulhouse"
+  ],
+  "texts": [
+   {
+    "lon": 7.1,
+    "lat": 48.15,
+    "text": "Vosges mountains",
+    "size": 11,
+    "rotation": 78
+   }
+  ],
+  "groups": [
+   {
+    "label": "Alsace AOC",
+    "color": "white3",
+    "regions": [
+     "Alsace / Vin d'Alsace"
+    ],
+    "labels": "none"
+   },
+   {
+    "label": "Alsace Grand Cru (51)",
+    "color": "white1",
+    "regions": [
+     "Alsace grand cru*"
+    ],
+    "labels": "none"
+   }
+  ],
+  "alias": {}
+ },
+ "rhone-north": {
+  "title": "Northern Rhône",
+  "subtitle": "Syrah on steep terraces · France",
+  "bbox": [
+   4.55,
+   44.88,
+   5.05,
+   45.55
+  ],
+  "countries": [
+   "FR"
+  ],
+  "focus_iso": [
+   "FR"
+  ],
+  "inset_note": "South of Lyon, along the Rhône",
+  "rivers": [
+   "Rhône",
+   "Isère"
+  ],
+  "cities": [
+   "Valence",
+   {
+    "name": "Vienne",
+    "lon": 4.874,
+    "lat": 45.525
+   },
+   {
+    "name": "Tain-l'Hermitage",
+    "lon": 4.84,
+    "lat": 45.07
+   }
+  ],
+  "groups": [
+   {
+    "label": "Côte-Rôtie",
+    "color": "red4",
+    "regions": [
+     "Côte-Rôtie"
+    ]
+   },
+   {
+    "label": "Condrieu & Château-Grillet",
+    "color": "white1",
+    "regions": [
+     "Condrieu",
+     "Château-Grillet"
+    ]
+   },
+   {
+    "label": "Hermitage",
+    "color": "red2",
+    "regions": [
+     "Hermitage / Ermitage / L'Hermitage / L'Ermitage"
+    ]
+   },
+   {
+    "label": "Cornas",
+    "color": "red1",
+    "regions": [
+     "Cornas"
+    ]
+   },
+   {
+    "label": "Saint-Joseph & Crozes-Hermitage",
+    "color": "red3",
+    "regions": [
+     "Saint-Joseph",
+     "Crozes-Hermitage / Crozes-Ermitage"
+    ]
+   },
+   {
+    "label": "Saint-Péray",
+    "color": "spark",
+    "regions": [
+     "Saint-Péray"
+    ]
+   }
+  ],
+  "alias": {
+   "Hermitage / Ermitage / L'Hermitage / L'Ermitage": "Hermitage",
+   "Crozes-Hermitage / Crozes-Ermitage": "Crozes-Hermitage"
+  }
+ },
+ "rhone-south": {
+  "title": "Southern Rhône",
+  "subtitle": "Grenache-based blends · France",
+  "bbox": [
+   4.45,
+   43.88,
+   5.25,
+   44.42
+  ],
+  "countries": [
+   "FR"
+  ],
+  "focus_iso": [
+   "FR"
+  ],
+  "inset_note": "Around Avignon and Orange",
+  "background": [
+   "Côtes du Rhône"
+  ],
+  "rivers": [
+   "Rhône",
+   "Durance",
+   "Ouvèze"
+  ],
+  "cities": [
+   "Avignon",
+   {
+    "name": "Orange",
+    "lon": 4.809,
+    "lat": 44.138
+   }
+  ],
+  "texts": [
+   {
+    "lon": 5.28,
+    "lat": 44.17,
+    "text": "Mont Ventoux",
+    "size": 8.5
+   }
+  ],
+  "groups": [
+   {
+    "label": "Châteauneuf-du-Pape",
+    "color": "red4",
+    "regions": [
+     "Châteauneuf-du-Pape"
+    ]
+   },
+   {
+    "label": "Gigondas & Vacqueyras",
+    "color": "red2",
+    "regions": [
+     "Gigondas",
+     "Vacqueyras"
+    ]
+   },
+   {
+    "label": "Other red Crus",
+    "color": "red3",
+    "regions": [
+     "Rasteau",
+     "Cairanne",
+     "Vinsobres",
+     "Lirac"
+    ]
+   },
+   {
+    "label": "Tavel",
+    "color": "rose",
+    "regions": [
+     "Tavel"
+    ]
+   },
+   {
+    "label": "Beaumes-de-Venise",
+    "color": "sweet",
+    "regions": [
+     "Muscat de Beaumes-de-Venise"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "champagne": {
+  "title": "Champagne",
+  "subtitle": "The cool limit of the vine · France",
+  "bbox": [
+   3.3,
+   47.9,
+   4.9,
+   49.35
+  ],
+  "countries": [
+   "FR"
+  ],
+  "focus_iso": [
+   "FR"
+  ],
+  "inset_note": "North-east France, ~150 km from Paris",
+  "rivers": [
+   "Marne",
+   "Seine",
+   "Aube"
+  ],
+  "cities": [
+   "Reims",
+   "Troyes",
+   {
+    "name": "Épernay",
+    "lon": 3.955,
+    "lat": 49.04
+   }
+  ],
+  "groups": [
+   {
+    "label": "Champagne AOC",
+    "color": "spark",
+    "regions": [
+     "Champagne"
+    ],
+    "labels": "none"
+   },
+   {
+    "label": "Rosé des Riceys",
+    "color": "rose",
+    "regions": [
+     "Rosé des Riceys"
+    ]
+   }
+  ],
+  "points": [
+   {
+    "name": "Montagne de Reims",
+    "lon": 4.05,
+    "lat": 49.15,
+    "color": "red2"
+   },
+   {
+    "name": "Vallée de la Marne",
+    "lon": 3.72,
+    "lat": 49.08,
+    "color": "red6",
+    "ha": "right"
+   },
+   {
+    "name": "Côte des Blancs",
+    "lon": 4.0,
+    "lat": 48.95,
+    "color": "white1"
+   },
+   {
+    "name": "Côte de Sézanne",
+    "lon": 3.72,
+    "lat": 48.72,
+    "color": "white1",
+    "ha": "right"
+   },
+   {
+    "name": "Côte des Bar",
+    "lon": 4.45,
+    "lat": 48.12,
+    "color": "red2"
+   }
+  ],
+  "alias": {}
+ },
+ "south-france": {
+  "title": "Languedoc, Roussillon & Provence",
+  "subtitle": "Mediterranean France",
+  "bbox": [
+   1.75,
+   42.35,
+   6.85,
+   44.05
+  ],
+  "countries": [
+   "FR"
+  ],
+  "focus_iso": [
+   "FR"
+  ],
+  "inset_note": "From the Spanish border to the Côte d'Azur",
+  "background": [
+   "Languedoc"
+  ],
+  "rivers": [
+   "Aude",
+   "Hérault",
+   "Rhône",
+   "Durance"
+  ],
+  "cities": [
+   "Montpellier",
+   "Perpignan",
+   "Marseille",
+   "Toulon",
+   "Nîmes",
+   {
+    "name": "Carcassonne",
+    "lon": 2.35,
+    "lat": 43.21
+   }
+  ],
+  "texts": [
+   {
+    "lon": 4.3,
+    "lat": 42.75,
+    "text": "Mediterranean",
+    "size": 12
+   }
+  ],
+  "groups": [
+   {
+    "label": "Languedoc: red Crus",
+    "color": "red3",
+    "regions": [
+     "Corbières",
+     "Minervois",
+     "Fitou",
+     "Saint-Chinian",
+     "Faugères"
+    ]
+   },
+   {
+    "label": "Roussillon: dry",
+    "color": "red4",
+    "regions": [
+     "Côtes du Roussillon Villages",
+     "Collioure"
+    ]
+   },
+   {
+    "label": "Vins Doux Naturels",
+    "color": "sweet",
+    "regions": [
+     "Banyuls",
+     "Maury",
+     "Rivesaltes",
+     "Muscat de Rivesaltes"
+    ]
+   },
+   {
+    "label": "Limoux",
+    "color": "spark",
+    "regions": [
+     "Limoux",
+     "Crémant de Limoux"
+    ],
+    "labels": "group",
+    "short": "Limoux"
+   },
+   {
+    "label": "Provence: rosé",
+    "color": "rose",
+    "regions": [
+     "Côtes de Provence",
+     "Coteaux d'Aix-en-Provence"
+    ]
+   },
+   {
+    "label": "Bandol",
+    "color": "red2",
+    "regions": [
+     "Bandol"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "southwest-france": {
+  "title": "South-west France",
+  "subtitle": "Bergerac, Cahors, Madiran, Jurançon",
+  "bbox": [
+   -0.95,
+   43.05,
+   1.8,
+   45.05
+  ],
+  "countries": [
+   "FR"
+  ],
+  "focus_iso": [
+   "FR"
+  ],
+  "inset_note": "Between Bordeaux and the Pyrenees",
+  "rivers": [
+   "Dordogne",
+   "Lot",
+   "Garonne",
+   "Adour",
+   "Tarn"
+  ],
+  "cities": [
+   "Toulouse",
+   "Pau",
+   {
+    "name": "Bergerac",
+    "lon": 0.48,
+    "lat": 44.85
+   },
+   {
+    "name": "Cahors",
+    "lon": 1.44,
+    "lat": 44.45
+   }
+  ],
+  "groups": [
+   {
+    "label": "Bergerac",
+    "color": "red3",
+    "regions": [
+     "Bergerac"
+    ]
+   },
+   {
+    "label": "Monbazillac",
+    "color": "sweet",
+    "regions": [
+     "Monbazillac"
+    ]
+   },
+   {
+    "label": "Cahors",
+    "color": "red4",
+    "regions": [
+     "Cahors"
+    ]
+   },
+   {
+    "label": "Madiran",
+    "color": "red2",
+    "regions": [
+     "Madiran"
+    ]
+   },
+   {
+    "label": "Jurançon",
+    "color": "sweet2",
+    "regions": [
+     "Jurançon"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "germany": {
+  "title": "Germany",
+  "subtitle": "The 13 wine regions (Anbaugebiete)",
+  "bbox": [
+   5.9,
+   47.45,
+   15.0,
+   52.0
+  ],
+  "countries": [
+   "DE"
+  ],
+  "focus_iso": [
+   "DE"
+  ],
+  "inset_note": "The northern limit of viticulture in Europe",
+  "rivers": [
+   "Rhine",
+   "Mosel",
+   "Main",
+   "Neckar",
+   "Elbe",
+   "Saale",
+   "Danube",
+   "Nahe"
+  ],
+  "cities": [
+   "Berlin",
+   "Frankfurt",
+   "Stuttgart",
+   "Dresden",
+   "Mainz",
+   "Munich"
+  ],
+  "groups": [
+   {
+    "label": "Mosel",
+    "color": "white1",
+    "regions": [
+     "Mosel"
+    ]
+   },
+   {
+    "label": "Rheingau & Mittelrhein",
+    "color": "white2",
+    "regions": [
+     "Rheingau",
+     "Mittelrhein"
+    ]
+   },
+   {
+    "label": "Rheinhessen & Nahe",
+    "color": "white3",
+    "regions": [
+     "Rheinhessen",
+     "Nahe"
+    ]
+   },
+   {
+    "label": "Pfalz",
+    "color": "white4",
+    "regions": [
+     "Pfalz"
+    ]
+   },
+   {
+    "label": "Baden & Württemberg",
+    "color": "red3",
+    "regions": [
+     "Baden",
+     "Württemberg"
+    ]
+   },
+   {
+    "label": "Ahr",
+    "color": "red4",
+    "regions": [
+     "Ahr"
+    ]
+   },
+   {
+    "label": "Franken",
+    "color": "white6",
+    "regions": [
+     "Franken"
+    ]
+   },
+   {
+    "label": "Eastern & small",
+    "color": "lav",
+    "regions": [
+     "Saale-Unstrut",
+     "Sachsen",
+     "Hessische Bergstraße"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "mosel-rhein": {
+  "title": "Mosel, Rheingau & Pfalz",
+  "subtitle": "The heart of Riesling · Germany",
+  "bbox": [
+   6.35,
+   49.05,
+   8.6,
+   50.6
+  ],
+  "countries": [
+   "DE"
+  ],
+  "focus_iso": [
+   "DE"
+  ],
+  "inset_note": "Western Germany, along the Rhine and its tributaries",
+  "rivers": [
+   "Rhine",
+   "Mosel",
+   "Nahe",
+   "Main",
+   "Ahr",
+   "Saar",
+   "Ruwer"
+  ],
+  "cities": [
+   "Mainz",
+   "Koblenz",
+   "Trier",
+   "Wiesbaden",
+   "Mannheim",
+   "Frankfurt"
+  ],
+  "groups": [
+   {
+    "label": "Mosel",
+    "color": "white1",
+    "regions": [
+     "Mosel"
+    ]
+   },
+   {
+    "label": "Rheingau",
+    "color": "white2",
+    "regions": [
+     "Rheingau"
+    ]
+   },
+   {
+    "label": "Mittelrhein",
+    "color": "mint",
+    "regions": [
+     "Mittelrhein"
+    ]
+   },
+   {
+    "label": "Nahe",
+    "color": "white5",
+    "regions": [
+     "Nahe"
+    ]
+   },
+   {
+    "label": "Rheinhessen",
+    "color": "white3",
+    "regions": [
+     "Rheinhessen"
+    ]
+   },
+   {
+    "label": "Pfalz",
+    "color": "white4",
+    "regions": [
+     "Pfalz"
+    ]
+   },
+   {
+    "label": "Ahr",
+    "color": "red4",
+    "regions": [
+     "Ahr"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "austria": {
+  "title": "Austria",
+  "subtitle": "Grüner Veltliner, Riesling, Blaufränkisch",
+  "bbox": [
+   14.0,
+   46.6,
+   17.2,
+   48.85
+  ],
+  "countries": [
+   "AT"
+  ],
+  "focus_iso": [
+   "AT"
+  ],
+  "inset_note": "Vineyards are in the east: Lower Austria, Vienna, Burgenland, Styria",
+  "background": [
+   "Niederösterreich",
+   "Burgenland",
+   "Steiermark"
+  ],
+  "rivers": [
+   "Danube",
+   "Kamp",
+   "Krems",
+   "Mur",
+   "Leitha"
+  ],
+  "cities": [
+   "Vienna",
+   "Graz",
+   {
+    "name": "Krems",
+    "lon": 15.61,
+    "lat": 48.41
+   }
+  ],
+  "groups": [
+   {
+    "label": "Wachau · Kremstal · Kamptal",
+    "color": "white1",
+    "regions": [
+     "Wachau",
+     "Kremstal",
+     "Kamptal",
+     "Traisental"
+    ]
+   },
+   {
+    "label": "Weinviertel & Wagram",
+    "color": "white2",
+    "regions": [
+     "Weinviertel",
+     "Wagram"
+    ]
+   },
+   {
+    "label": "Wien",
+    "color": "white4",
+    "regions": [
+     "Wien"
+    ]
+   },
+   {
+    "label": "Neusiedlersee",
+    "color": "sweet",
+    "regions": [
+     "Neusiedlersee"
+    ]
+   },
+   {
+    "label": "Leithaberg",
+    "color": "white3",
+    "regions": [
+     "Leithaberg"
+    ]
+   },
+   {
+    "label": "Mittelburgenland & Eisenberg",
+    "color": "red2",
+    "regions": [
+     "Mittelburgenland",
+     "Eisenberg"
+    ]
+   },
+   {
+    "label": "Carnuntum & Thermenregion",
+    "color": "red3",
+    "regions": [
+     "Carnuntum",
+     "Thermenregion"
+    ]
+   },
+   {
+    "label": "Styria",
+    "color": "white6",
+    "regions": [
+     "Südsteiermark",
+     "Süd-Oststeiermark",
+     "Weststeiermark"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "tokaj": {
+  "title": "Tokaj",
+  "subtitle": "Botrytis and Aszú · Hungary",
+  "bbox": [
+   21.1,
+   47.98,
+   21.85,
+   48.52
+  ],
+  "countries": [
+   "HU"
+  ],
+  "focus_iso": [
+   "HU"
+  ],
+  "inset_note": "North-east Hungary, near the Slovak border",
+  "rivers": [
+   "Tisza",
+   "Bodrog"
+  ],
+  "cities": [
+   {
+    "name": "Tokaj",
+    "lon": 21.41,
+    "lat": 48.12
+   },
+   {
+    "name": "Sárospatak",
+    "lon": 21.57,
+    "lat": 48.32
+   },
+   {
+    "name": "Sátoraljaújhely",
+    "lon": 21.66,
+    "lat": 48.4
+   },
+   {
+    "name": "Tállya",
+    "lon": 21.23,
+    "lat": 48.24
+   }
+  ],
+  "alias": {
+   "Tokaj / Tokaji": "Tokaj"
+  },
+  "groups": [
+   {
+    "label": "Tokaj",
+    "color": "sweet",
+    "regions": [
+     "Tokaj / Tokaji"
+    ]
+   }
+  ]
+ },
+ "greece": {
+  "title": "Greece",
+  "subtitle": "Xinomavro, Agiorgitiko, Assyrtiko, Moschofilero",
+  "bbox": [
+   19.4,
+   34.85,
+   27.9,
+   41.75
+  ],
+  "countries": [
+   "GR"
+  ],
+  "focus_iso": [
+   "GR"
+  ],
+  "inset_note": "",
+  "inset": false,
+  "rivers": [
+   "Aliakmonas",
+   "Axios",
+   "Pineios"
+  ],
+  "cities": [
+   {
+    "name": "Athens",
+    "lon": 23.727,
+    "lat": 37.984
+   },
+   {
+    "name": "Thessaloniki",
+    "lon": 22.944,
+    "lat": 40.64
+   },
+   {
+    "name": "Patras",
+    "lon": 21.735,
+    "lat": 38.246
+   },
+   {
+    "name": "Heraklion",
+    "lon": 25.144,
+    "lat": 35.339
+   }
+  ],
+  "groups": [
+   {
+    "label": "Xinomavro",
+    "color": "red4",
+    "regions": [
+     "Νάουσα",
+     "Αμύνταιο",
+     "Γουμένισσα",
+     "Ραψάνη"
+    ]
+   },
+   {
+    "label": "Agiorgitiko",
+    "color": "red2",
+    "regions": [
+     "Νεμέα"
+    ]
+   },
+   {
+    "label": "Assyrtiko",
+    "color": "white1",
+    "regions": [
+     "Σαντορίνη"
+    ]
+   },
+   {
+    "label": "Moschofilero",
+    "color": "white2",
+    "regions": [
+     "Μαντινεία"
+    ]
+   },
+   {
+    "label": "Robola & Roditis",
+    "color": "white4",
+    "regions": [
+     "Ρομπόλα Κεφαλληνίας",
+     "Πάτρα"
+    ]
+   },
+   {
+    "label": "Sweet (Muscat, Mavrodaphne)",
+    "color": "sweet",
+    "regions": [
+     "Σάμος",
+     "Μοσχάτος Λήμνου",
+     "Μοσχάτο Πατρών",
+     "Μαυροδάφνη Πατρών",
+     "Μοσχάτος Ρίου Πάτρας",
+     "Μονεμβασία- Malvasia"
+    ]
+   },
+   {
+    "label": "Crete",
+    "color": "red3",
+    "regions": [
+     "Πεζά",
+     "Αρχάνες",
+     "Δαφνές",
+     "Σητεία",
+     "Χάνδακας - Candia"
+    ]
+   }
+  ],
+  "hide_labels": [
+   "Μοσχάτος Ρίου Πάτρας",
+   "Μοσχάτο Πατρών",
+   "Μαυροδάφνη Πατρών",
+   "Χάνδακας - Candia"
+  ],
+  "alias": {
+   "Νάουσα": "Naoussa",
+   "Αμύνταιο": "Amyndeon",
+   "Γουμένισσα": "Goumenissa",
+   "Ραψάνη": "Rapsani",
+   "Νεμέα": "Nemea",
+   "Σαντορίνη": "Santorini",
+   "Μαντινεία": "Mantinia",
+   "Ρομπόλα Κεφαλληνίας": "Robola of Kefalonia",
+   "Πάτρα": "Patras",
+   "Σάμος": "Samos",
+   "Μοσχάτος Λήμνου": "Muscat of Limnos",
+   "Μοσχάτο Πατρών": "Muscat of Patras",
+   "Μαυροδάφνη Πατρών": "Mavrodaphne of Patras",
+   "Μοσχάτος Ρίου Πάτρας": "Muscat of Rio Patras",
+   "Μονεμβασία- Malvasia": "Monemvasia-Malvasia",
+   "Πεζά": "Still",
+   "Αρχάνες": "Archanes",
+   "Δαφνές": "Dafnes",
+   "Σητεία": "Sitia",
+   "Χάνδακας - Candia": "Handakas-Candia"
+  }
+ },
+ "piedmont": {
+  "title": "Piedmont",
+  "subtitle": "Nebbiolo, Barbera, Moscato · Italy",
+  "bbox": [
+   7.55,
+   44.4,
+   8.95,
+   45.05
+  ],
+  "countries": [
+   "IT"
+  ],
+  "focus_iso": [
+   "IT"
+  ],
+  "inset_note": "North-west Italy, at the foot of the Alps",
+  "rivers": [
+   "Tanaro",
+   "Po",
+   "Bormida"
+  ],
+  "cities": [
+   "Turin",
+   "Alessandria",
+   {
+    "name": "Alba",
+    "lon": 8.035,
+    "lat": 44.7
+   },
+   {
+    "name": "Asti",
+    "lon": 8.206,
+    "lat": 44.9
+   }
+  ],
+  "groups": [
+   {
+    "label": "Barolo",
+    "color": "red4",
+    "regions": [
+     "Barolo"
+    ]
+   },
+   {
+    "label": "Barbaresco",
+    "color": "red2",
+    "regions": [
+     "Barbaresco"
+    ]
+   },
+   {
+    "label": "Roero",
+    "color": "white3",
+    "regions": [
+     "Roero"
+    ]
+   },
+   {
+    "label": "Barbera d'Asti",
+    "color": "red3",
+    "regions": [
+     "Barbera d'Asti"
+    ]
+   },
+   {
+    "label": "Gavi",
+    "color": "white2",
+    "regions": [
+     "Gavi / Cortese di Gavi"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "northeast-italy": {
+  "title": "North-east Italy",
+  "subtitle": "Veneto, Friuli, Trentino-Alto Adige",
+  "bbox": [
+   10.4,
+   45.15,
+   13.95,
+   46.95
+  ],
+  "countries": [
+   "IT"
+  ],
+  "focus_iso": [
+   "IT"
+  ],
+  "inset_note": "From Lake Garda to the Slovenian border",
+  "rivers": [
+   "Adige",
+   "Piave",
+   "Po",
+   "Tagliamento",
+   "Brenta"
+  ],
+  "cities": [
+   "Venice",
+   "Verona",
+   "Trento",
+   "Bolzano",
+   "Udine",
+   "Treviso"
+  ],
+  "groups": [
+   {
+    "label": "Valpolicella & Amarone",
+    "color": "red2",
+    "regions": [
+     "Valpolicella",
+     "Amarone della Valpolicella",
+     "Recioto della Valpolicella",
+     "Valpolicella Ripasso"
+    ],
+    "labels": "group",
+    "short": "Valpolicella"
+   },
+   {
+    "label": "Bardolino",
+    "color": "rose",
+    "regions": [
+     "Bardolino"
+    ]
+   },
+   {
+    "label": "Soave",
+    "color": "white1",
+    "regions": [
+     "Soave",
+     "Recioto di Soave"
+    ],
+    "labels": "group",
+    "short": "Soave"
+   },
+   {
+    "label": "Prosecco DOCG",
+    "color": "spark",
+    "regions": [
+     "Conegliano Valdobbiadene - Prosecco / Valdobbiadene - Prosecco / Conegliano - Prosecco",
+     "Colli Asolani - Prosecco / Asolo - Prosecco"
+    ]
+   },
+   {
+    "label": "Friuli",
+    "color": "white4",
+    "regions": [
+     "Collio Goriziano / Collio",
+     "Friuli Colli Orientali"
+    ]
+   },
+   {
+    "label": "Trentino & Alto Adige",
+    "color": "white6",
+    "regions": [
+     "Trentino",
+     "Alto Adige / dell'Alto Adige / Südtirol / Südtiroler"
+    ]
+   }
+  ],
+  "alias": {
+   "Conegliano Valdobbiadene - Prosecco / Valdobbiadene - Prosecco / Conegliano - Prosecco": "Conegliano Valdobbiadene",
+   "Colli Asolani - Prosecco / Asolo - Prosecco": "Asolo"
+  }
+ },
+ "tuscany": {
+  "title": "Tuscany",
+  "subtitle": "Sangiovese and Super Tuscans · Italy",
+  "bbox": [
+   10.35,
+   42.45,
+   12.15,
+   44.0
+  ],
+  "countries": [
+   "IT"
+  ],
+  "focus_iso": [
+   "IT"
+  ],
+  "inset_note": "Central Italy, on the Tyrrhenian coast",
+  "rivers": [
+   "Arno",
+   "Ombrone",
+   "Orcia"
+  ],
+  "cities": [
+   "Florence",
+   "Siena",
+   "Pisa",
+   "Livorno",
+   "Grosseto",
+   {
+    "name": "Montalcino",
+    "lon": 11.49,
+    "lat": 43.06
+   },
+   {
+    "name": "Montepulciano",
+    "lon": 11.78,
+    "lat": 43.1
+   }
+  ],
+  "groups": [
+   {
+    "label": "Chianti",
+    "color": "red3",
+    "regions": [
+     "Chianti"
+    ],
+    "labels": "group",
+    "short": "Chianti"
+   },
+   {
+    "label": "Chianti Classico",
+    "color": "red4",
+    "regions": [
+     "Chianti Classico"
+    ]
+   },
+   {
+    "label": "Brunello di Montalcino",
+    "color": "red2",
+    "regions": [
+     "Brunello di Montalcino"
+    ]
+   },
+   {
+    "label": "Vino Nobile di Montepulciano",
+    "color": "red1",
+    "regions": [
+     "Vino Nobile di Montepulciano"
+    ]
+   },
+   {
+    "label": "Bolgheri",
+    "color": "red6",
+    "regions": [
+     "Bolgheri"
+    ]
+   },
+   {
+    "label": "Morellino di Scansano",
+    "color": "red5",
+    "regions": [
+     "Morellino di Scansano"
+    ]
+   },
+   {
+    "label": "Vernaccia di San Gimignano",
+    "color": "white1",
+    "regions": [
+     "Vernaccia di San Gimignano"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "central-italy": {
+  "title": "Central Italy",
+  "subtitle": "Marche, Abruzzo, Umbria, Lazio",
+  "bbox": [
+   11.7,
+   41.55,
+   14.85,
+   43.75
+  ],
+  "countries": [
+   "IT"
+  ],
+  "focus_iso": [
+   "IT"
+  ],
+  "inset_note": "From the Adriatic to Rome",
+  "rivers": [
+   "Tiber",
+   "Pescara"
+  ],
+  "cities": [
+   "Rome",
+   "Ancona",
+   "Pescara",
+   "Perugia",
+   {
+    "name": "Orvieto",
+    "lon": 12.11,
+    "lat": 42.72
+   }
+  ],
+  "groups": [
+   {
+    "label": "Verdicchio",
+    "color": "white1",
+    "regions": [
+     "Verdicchio dei Castelli di Jesi",
+     "Verdicchio di Matelica"
+    ]
+   },
+   {
+    "label": "Montepulciano d'Abruzzo",
+    "color": "red4",
+    "regions": [
+     "Montepulciano d'Abruzzo"
+    ]
+   },
+   {
+    "label": "Rosso Conero",
+    "color": "red2",
+    "regions": [
+     "Rosso Conero",
+     "Conero"
+    ]
+   },
+   {
+    "label": "Montefalco Sagrantino",
+    "color": "red1",
+    "regions": [
+     "Montefalco Sagrantino"
+    ]
+   },
+   {
+    "label": "Orvieto",
+    "color": "white3",
+    "regions": [
+     "Orvieto"
+    ]
+   },
+   {
+    "label": "Frascati",
+    "color": "white2",
+    "regions": [
+     "Frascati"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "southern-italy": {
+  "title": "Southern Italy & Sicily",
+  "subtitle": "Campania, Basilicata, Puglia, Sicilia",
+  "bbox": [
+   12.2,
+   36.6,
+   18.55,
+   41.6
+  ],
+  "countries": [
+   "IT"
+  ],
+  "focus_iso": [
+   "IT"
+  ],
+  "inset_note": "",
+  "inset": false,
+  "cities": [
+   "Naples",
+   "Bari",
+   "Palermo",
+   "Catania",
+   {
+    "name": "Avellino",
+    "lon": 14.79,
+    "lat": 40.91
+   }
+  ],
+  "texts": [
+   {
+    "lon": 15.0,
+    "lat": 37.75,
+    "text": "Etna",
+    "size": 9
+   }
+  ],
+  "groups": [
+   {
+    "label": "Campania: Aglianico",
+    "color": "red4",
+    "regions": [
+     "Taurasi"
+    ]
+   },
+   {
+    "label": "Campania: whites",
+    "color": "white1",
+    "regions": [
+     "Fiano di Avellino",
+     "Greco di Tufo"
+    ]
+   },
+   {
+    "label": "Aglianico del Vulture",
+    "color": "red2",
+    "regions": [
+     "Aglianico del Vulture"
+    ]
+   },
+   {
+    "label": "Puglia",
+    "color": "red3",
+    "regions": [
+     "Primitivo di Manduria",
+     "Salice Salentino",
+     "Castel del Monte"
+    ]
+   },
+   {
+    "label": "Etna",
+    "color": "red1",
+    "regions": [
+     "Etna"
+    ]
+   },
+   {
+    "label": "Sicily: others",
+    "color": "red5",
+    "regions": [
+     "Cerasuolo di Vittoria"
+    ]
+   },
+   {
+    "label": "Marsala",
+    "color": "fort",
+    "regions": [
+     "Marsala"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "rioja-navarra": {
+  "title": "Rioja & Navarra",
+  "subtitle": "Tempranillo in the Ebro valley · Spain",
+  "bbox": [
+   -3.2,
+   41.95,
+   -1.35,
+   42.9
+  ],
+  "countries": [
+   "ES"
+  ],
+  "focus_iso": [
+   "ES"
+  ],
+  "inset_note": "Northern Spain",
+  "rivers": [
+   "Ebro",
+   "Najerilla",
+   "Oja",
+   "Iregua"
+  ],
+  "cities": [
+   {
+    "name": "Logroño",
+    "lon": -2.445,
+    "lat": 42.465
+   },
+   {
+    "name": "Haro",
+    "lon": -2.847,
+    "lat": 42.577
+   },
+   "Pamplona"
+  ],
+  "texts": [
+   {
+    "lon": -2.95,
+    "lat": 42.42,
+    "text": "Rioja Alta",
+    "size": 9.5,
+    "style": "normal",
+    "color": "#6B2A3A"
+   },
+   {
+    "lon": -2.55,
+    "lat": 42.6,
+    "text": "Rioja Alavesa",
+    "size": 9.5,
+    "style": "normal",
+    "color": "#6B2A3A"
+   },
+   {
+    "lon": -2.0,
+    "lat": 42.2,
+    "text": "Rioja Oriental",
+    "size": 9.5,
+    "style": "normal",
+    "color": "#6B2A3A"
+   },
+   {
+    "lon": -2.6,
+    "lat": 42.73,
+    "text": "Sierra de Cantabria",
+    "size": 8.5
+   }
+  ],
+  "groups": [
+   {
+    "label": "Rioja DOCa",
+    "color": "red3",
+    "regions": [
+     "Rioja"
+    ],
+    "labels": "none"
+   },
+   {
+    "label": "Navarra",
+    "color": "rose",
+    "regions": [
+     "Navarra"
+    ],
+    "labels": "group",
+    "short": "Navarra"
+   }
+  ],
+  "alias": {}
+ },
+ "castilla-leon": {
+  "title": "Castilla y León",
+  "subtitle": "Ribera del Duero, Rueda, Toro, Bierzo · Spain",
+  "bbox": [
+   -7.0,
+   41.15,
+   -3.3,
+   42.85
+  ],
+  "countries": [
+   "ES"
+  ],
+  "focus_iso": [
+   "ES"
+  ],
+  "inset_note": "The central plateau (Meseta) in northern Spain",
+  "rivers": [
+   "Duero",
+   "Sil",
+   "Pisuerga"
+  ],
+  "cities": [
+   "Valladolid",
+   "León",
+   "Burgos",
+   "Salamanca",
+   "Zamora"
+  ],
+  "groups": [
+   {
+    "label": "Ribera del Duero",
+    "color": "red4",
+    "regions": [
+     "Ribera del Duero"
+    ]
+   },
+   {
+    "label": "Toro",
+    "color": "red2",
+    "regions": [
+     "Toro"
+    ]
+   },
+   {
+    "label": "Rueda",
+    "color": "white1",
+    "regions": [
+     "Rueda"
+    ]
+   },
+   {
+    "label": "Bierzo",
+    "color": "red1",
+    "regions": [
+     "Bierzo"
+    ]
+   },
+   {
+    "label": "Cigales",
+    "color": "rose",
+    "regions": [
+     "Cigales"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "catalonia": {
+  "title": "Catalonia",
+  "subtitle": "Priorat, Penedès, Cava · Spain",
+  "bbox": [
+   0.3,
+   40.9,
+   2.4,
+   41.9
+  ],
+  "countries": [
+   "ES"
+  ],
+  "focus_iso": [
+   "ES"
+  ],
+  "inset_note": "North-east Spain, around Barcelona",
+  "rivers": [
+   "Ebro",
+   "Llobregat"
+  ],
+  "cities": [
+   "Barcelona",
+   "Tarragona",
+   "Lleida",
+   {
+    "name": "Sant Sadurní d'Anoia",
+    "lon": 1.785,
+    "lat": 41.425
+   }
+  ],
+  "groups": [
+   {
+    "label": "Priorat DOCa",
+    "color": "red4",
+    "regions": [
+     "Priorat / Priorato"
+    ]
+   },
+   {
+    "label": "Montsant",
+    "color": "red2",
+    "regions": [
+     "Montsant"
+    ]
+   },
+   {
+    "label": "Penedès",
+    "color": "spark",
+    "regions": [
+     "Penedès"
+    ]
+   },
+   {
+    "label": "Other DOs",
+    "color": "red3",
+    "regions": [
+     "Terra Alta",
+     "Conca de Barberà",
+     "Costers del Segre"
+    ]
+   }
+  ],
+  "alias": {
+   "Priorat / Priorato": "Priorat"
+  }
+ },
+ "galicia": {
+  "title": "Galicia",
+  "subtitle": "Rías Baixas & green Spain",
+  "bbox": [
+   -9.2,
+   41.8,
+   -6.75,
+   42.95
+  ],
+  "countries": [
+   "ES"
+  ],
+  "focus_iso": [
+   "ES"
+  ],
+  "inset_note": "North-west Spain, on the Atlantic",
+  "rivers": [
+   "Miño",
+   "Sil"
+  ],
+  "cities": [
+   "Vigo",
+   "Pontevedra",
+   "Ourense",
+   "Santiago de Compostela"
+  ],
+  "groups": [
+   {
+    "label": "Rías Baixas",
+    "color": "white1",
+    "regions": [
+     "Rías Baixas"
+    ]
+   },
+   {
+    "label": "Ribeiro",
+    "color": "white3",
+    "regions": [
+     "Ribeiro"
+    ]
+   },
+   {
+    "label": "Valdeorras",
+    "color": "white2",
+    "regions": [
+     "Valdeorras"
+    ]
+   },
+   {
+    "label": "Ribeira Sacra",
+    "color": "red1",
+    "regions": [
+     "Ribeira Sacra"
+    ]
+   },
+   {
+    "label": "Monterrei",
+    "color": "white4",
+    "regions": [
+     "Monterrei"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "sherry": {
+  "title": "Jerez (Sherry)",
+  "subtitle": "The Sherry triangle · Andalusia, Spain",
+  "bbox": [
+   -6.55,
+   36.45,
+   -5.95,
+   36.95
+  ],
+  "countries": [
+   "ES"
+  ],
+  "focus_iso": [
+   "ES"
+  ],
+  "inset_note": "Southern Spain, near Cádiz",
+  "rivers": [
+   "Guadalquivir",
+   "Guadalete"
+  ],
+  "cities": [
+   {
+    "name": "Jerez de la Frontera",
+    "lon": -6.137,
+    "lat": 36.686
+   },
+   {
+    "name": "Sanlúcar de Barrameda",
+    "lon": -6.35,
+    "lat": 36.778
+   },
+   {
+    "name": "El Puerto de Santa María",
+    "lon": -6.233,
+    "lat": 36.6
+   },
+   "Cádiz"
+  ],
+  "texts": [
+   {
+    "lon": -6.45,
+    "lat": 36.55,
+    "text": "Atlantic",
+    "size": 10
+   }
+  ],
+  "groups": [
+   {
+    "label": "Jerez-Xérès-Sherry",
+    "color": "fort2",
+    "regions": [
+     "Jerez-Xérès-Sherry / Jerez / Xérès / Sherry"
+    ],
+    "labels": "none"
+   },
+   {
+    "label": "Manzanilla-Sanlúcar",
+    "color": "white3",
+    "regions": [],
+    "labels": "none"
+   }
+  ],
+  "alias": {}
+ },
+ "portugal": {
+  "title": "Portugal",
+  "subtitle": "Native grapes from Minho to Alentejo",
+  "bbox": [
+   -9.6,
+   37.0,
+   -6.1,
+   42.2
+  ],
+  "countries": [
+   "PT"
+  ],
+  "focus_iso": [
+   "PT"
+  ],
+  "inset_note": "",
+  "inset": false,
+  "rivers": [
+   "Douro",
+   "Tagus",
+   "Mondego",
+   "Minho",
+   "Guadiana"
+  ],
+  "cities": [
+   "Lisbon",
+   "Porto",
+   "Coimbra",
+   "Évora"
+  ],
+  "groups": [
+   {
+    "label": "Vinho Verde",
+    "color": "white2",
+    "regions": [
+     "Vinho Verde"
+    ]
+   },
+   {
+    "label": "Douro & Porto",
+    "color": "fort",
+    "regions": [
+     "Douro",
+     "Porto / Port / vinho do Porto / Port Wine / vin de Porto / Oporto / Portvin / Portwein / Portwijn"
+    ],
+    "labels": "group",
+    "short": "Douro"
+   },
+   {
+    "label": "Dão",
+    "color": "red3",
+    "regions": [
+     "Dão"
+    ]
+   },
+   {
+    "label": "Bairrada",
+    "color": "red2",
+    "regions": [
+     "Bairrada"
+    ]
+   },
+   {
+    "label": "Alentejo",
+    "color": "red5",
+    "regions": [
+     "Alentejo"
+    ]
+   },
+   {
+    "label": "Setúbal",
+    "color": "sweet",
+    "regions": [
+     "Setúbal"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "douro": {
+  "title": "Douro Valley",
+  "subtitle": "Port and dry reds · Portugal",
+  "bbox": [
+   -8.1,
+   40.9,
+   -6.75,
+   41.5
+  ],
+  "countries": [
+   "PT"
+  ],
+  "focus_iso": [
+   "PT"
+  ],
+  "inset_note": "East of Porto, up to the Spanish border",
+  "rivers": [
+   "Douro",
+   "Corgo",
+   "Tua",
+   "Côa",
+   "Távora"
+  ],
+  "cities": [
+   {
+    "name": "Peso da Régua",
+    "lon": -7.787,
+    "lat": 41.163
+   },
+   {
+    "name": "Pinhão",
+    "lon": -7.545,
+    "lat": 41.19
+   }
+  ],
+  "texts": [
+   {
+    "lon": -7.85,
+    "lat": 41.3,
+    "text": "Baixo Corgo",
+    "size": 10,
+    "style": "normal",
+    "color": "#5C3524"
+   },
+   {
+    "lon": -7.5,
+    "lat": 41.28,
+    "text": "Cima Corgo",
+    "size": 10,
+    "style": "normal",
+    "color": "#5C3524"
+   },
+   {
+    "lon": -7.05,
+    "lat": 41.2,
+    "text": "Douro Superior",
+    "size": 10,
+    "style": "normal",
+    "color": "#5C3524"
+   }
+  ],
+  "groups": [
+   {
+    "label": "Douro / Porto DOC",
+    "color": "fort2",
+    "regions": [
+     "Porto / Port / vinho do Porto / Port Wine / vin de Porto / Oporto / Portvin / Portwein / Portwijn"
+    ],
+    "labels": "none"
+   }
+  ],
+  "alias": {}
+ },
+ "napa-sonoma": {
+  "title": "Napa & Sonoma",
+  "subtitle": "North Coast · California, USA",
+  "bbox": [
+   -123.25,
+   38.1,
+   -122.2,
+   38.95
+  ],
+  "countries": [
+   "US"
+  ],
+  "focus_iso": [
+   "US"
+  ],
+  "inset_note": "North of San Francisco",
+  "rivers": [
+   "Russian",
+   "Napa"
+  ],
+  "cities": [
+   "San Francisco",
+   "Santa Rosa",
+   {
+    "name": "Napa",
+    "lon": -122.286,
+    "lat": 38.297
+   },
+   {
+    "name": "Healdsburg",
+    "lon": -122.87,
+    "lat": 38.61
+   }
+  ],
+  "texts": [
+   {
+    "lon": -123.12,
+    "lat": 38.25,
+    "text": "Pacific",
+    "size": 10
+   }
+  ],
+  "background": [
+   "Napa Valley"
+  ],
+  "groups": [
+   {
+    "label": "Napa: valley floor",
+    "color": "red4",
+    "regions": [
+     "Oakville",
+     "Rutherford",
+     "Stags Leap District",
+     "Calistoga",
+     "St. Helena",
+     "Yountville"
+    ]
+   },
+   {
+    "label": "Napa: mountains",
+    "color": "red2",
+    "regions": [
+     "Howell Mountain",
+     "Mt. Veeder",
+     "Spring Mountain District",
+     "Diamond Mountain District"
+    ]
+   },
+   {
+    "label": "Los Carneros",
+    "color": "spark",
+    "regions": [
+     "Los Carneros"
+    ]
+   },
+   {
+    "label": "Sonoma: cool",
+    "color": "red1",
+    "regions": [
+     "Russian River Valley",
+     "Sonoma Coast",
+     "Petaluma Gap"
+    ]
+   },
+   {
+    "label": "Sonoma: warm",
+    "color": "red3",
+    "regions": [
+     "Dry Creek Valley",
+     "Alexander Valley",
+     "Sonoma Valley"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "california-central": {
+  "title": "Central Coast & Lodi",
+  "subtitle": "California, USA",
+  "bbox": [
+   -122.7,
+   34.45,
+   -119.9,
+   38.35
+  ],
+  "countries": [
+   "US"
+  ],
+  "focus_iso": [
+   "US"
+  ],
+  "inset_note": "From San Francisco Bay to Santa Barbara",
+  "cities": [
+   "San Francisco",
+   "San Jose",
+   "Sacramento",
+   "Santa Barbara",
+   {
+    "name": "Paso Robles",
+    "lon": -120.69,
+    "lat": 35.63
+   }
+  ],
+  "texts": [
+   {
+    "lon": -121.6,
+    "lat": 35.2,
+    "text": "Pacific",
+    "size": 11
+   }
+  ],
+  "labels": "each",
+  "groups": [
+   {
+    "label": "Cool coastal valleys",
+    "color": "red1",
+    "regions": [
+     "Santa Maria Valley",
+     "Sta. Rita Hills",
+     "Santa Lucia Highlands",
+     "Edna Valley",
+     "Arroyo Seco"
+    ]
+   },
+   {
+    "label": "Santa Cruz Mountains",
+    "color": "red2",
+    "regions": [
+     "Santa Cruz Mountains"
+    ]
+   },
+   {
+    "label": "Paso Robles",
+    "color": "red4",
+    "regions": [
+     "Paso Robles"
+    ]
+   },
+   {
+    "label": "Lodi",
+    "color": "red3",
+    "regions": [
+     "Lodi"
+    ]
+   },
+   {
+    "label": "Others",
+    "color": "white3",
+    "regions": [
+     "Monterey",
+     "Livermore Valley",
+     "Santa Ynez Valley"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "oregon-washington": {
+  "title": "Oregon & Washington",
+  "subtitle": "Pacific Northwest, USA",
+  "bbox": [
+   -124.3,
+   42.0,
+   -116.8,
+   47.6
+  ],
+  "countries": [
+   "US"
+  ],
+  "focus_iso": [
+   "US"
+  ],
+  "inset_note": "North-west USA",
+  "rivers": [
+   "Columbia",
+   "Willamette",
+   "Snake",
+   "Yakima"
+  ],
+  "cities": [
+   "Portland",
+   "Seattle",
+   {
+    "name": "Walla Walla",
+    "lon": -118.34,
+    "lat": 46.06
+   },
+   {
+    "name": "Yakima",
+    "lon": -120.51,
+    "lat": 46.6
+   }
+  ],
+  "texts": [
+   {
+    "lon": -121.5,
+    "lat": 45.2,
+    "text": "Cascade Range",
+    "size": 10,
+    "rotation": 85
+   }
+  ],
+  "hide_labels": [
+   "Columbia Valley"
+  ],
+  "groups": [
+   {
+    "label": "Willamette Valley",
+    "color": "red1",
+    "regions": [
+     "Willamette Valley"
+    ],
+    "labels": "group",
+    "short": "Willamette Valley"
+   },
+   {
+    "label": "Southern Oregon",
+    "color": "red3",
+    "regions": [
+     "Umpqua Valley",
+     "Rogue Valley"
+    ]
+   },
+   {
+    "label": "Columbia Valley",
+    "color": "red4",
+    "regions": [
+     "Columbia Valley"
+    ],
+    "labels": "none"
+   },
+   {
+    "label": "Washington sub-AVAs",
+    "color": "red2",
+    "regions": [
+     "Yakima Valley",
+     "Walla Walla Valley",
+     "Red Mountain",
+     "Horse Heaven Hills",
+     "Wahluke Slope"
+    ]
+   }
+  ],
+  "alias": {}
+ },
+ "australia": {
+  "title": "Australia",
+  "subtitle": "Key GI zones",
+  "bbox": [
+   113.5,
+   -43.8,
+   153.8,
+   -30.5
+  ],
+  "countries": [
+   "AU"
+  ],
+  "focus_iso": [
+   "AU"
+  ],
+  "inset": false,
+  "rivers": [
+   "Murray",
+   "Murrumbidgee",
+   "Darling"
+  ],
+  "cities": [
+   "Adelaide",
+   "Melbourne",
+   "Sydney",
+   "Perth",
+   "Hobart"
+  ],
+  "groups": [
+   {
+    "label": "Warm: rich Shiraz",
+    "color": "red4",
+    "regions": []
+   },
+   {
+    "label": "Cooler: Cabernet",
+    "color": "red2",
+    "regions": []
+   },
+   {
+    "label": "High-altitude Riesling",
+    "color": "white1",
+    "regions": []
+   },
+   {
+    "label": "Cool climates",
+    "color": "white4",
+    "regions": []
+   },
+   {
+    "label": "Hunter Semillon",
+    "color": "white2",
+    "regions": []
+   },
+   {
+    "label": "Sparkling",
+    "color": "spark",
+    "regions": []
+   },
+   {
+    "label": "Fortified",
+    "color": "fort",
+    "regions": []
+   },
+   {
+    "label": "Irrigated volume",
+    "color": "sand",
+    "regions": []
+   }
+  ],
+  "points": [
+   {
+    "name": "Barossa Valley",
+    "lon": 138.96,
+    "lat": -34.53,
+    "color": "red4",
+    "ha": "right"
+   },
+   {
+    "name": "Eden Valley",
+    "lon": 139.1,
+    "lat": -34.64,
+    "color": "white1"
+   },
+   {
+    "name": "Clare Valley",
+    "lon": 138.6,
+    "lat": -33.83,
+    "color": "white1",
+    "ha": "right"
+   },
+   {
+    "name": "McLaren Vale",
+    "lon": 138.54,
+    "lat": -35.22,
+    "color": "red4",
+    "ha": "right"
+   },
+   {
+    "name": "Adelaide Hills",
+    "lon": 138.8,
+    "lat": -34.95,
+    "color": "white4"
+   },
+   {
+    "name": "Coonawarra",
+    "lon": 140.83,
+    "lat": -37.29,
+    "color": "red2"
+   },
+   {
+    "name": "Riverland",
+    "lon": 140.6,
+    "lat": -34.2,
+    "color": "sand"
+   },
+   {
+    "name": "Murray-Darling",
+    "lon": 142.2,
+    "lat": -34.3,
+    "color": "sand"
+   },
+   {
+    "name": "Heathcote",
+    "lon": 144.7,
+    "lat": -36.92,
+    "color": "red4",
+    "ha": "right"
+   },
+   {
+    "name": "Yarra Valley",
+    "lon": 145.45,
+    "lat": -37.7,
+    "color": "white4"
+   },
+   {
+    "name": "Mornington Peninsula",
+    "lon": 145.05,
+    "lat": -38.35,
+    "color": "white4"
+   },
+   {
+    "name": "Rutherglen",
+    "lon": 146.46,
+    "lat": -36.05,
+    "color": "fort"
+   },
+   {
+    "name": "Riverina",
+    "lon": 146.2,
+    "lat": -34.3,
+    "color": "sand"
+   },
+   {
+    "name": "Hunter Valley",
+    "lon": 151.3,
+    "lat": -32.75,
+    "color": "white2",
+    "ha": "right"
+   },
+   {
+    "name": "Margaret River",
+    "lon": 115.08,
+    "lat": -33.95,
+    "color": "red2"
+   },
+   {
+    "name": "Great Southern",
+    "lon": 117.9,
+    "lat": -34.7,
+    "color": "white1"
+   },
+   {
+    "name": "Tasmania",
+    "lon": 147.0,
+    "lat": -41.9,
+    "color": "spark"
+   }
+  ],
+  "alias": {}
+ },
+ "new-zealand": {
+  "title": "New Zealand",
+  "subtitle": "Key wine regions",
+  "bbox": [
+   166.3,
+   -47.4,
+   179.0,
+   -34.3
+  ],
+  "countries": [
+   "NZ"
+  ],
+  "focus_iso": [
+   "NZ"
+  ],
+  "inset": false,
+  "cities": [
+   "Auckland",
+   "Wellington",
+   "Christchurch"
+  ],
+  "groups": [
+   {
+    "label": "Sauvignon Blanc",
+    "color": "white2",
+    "regions": []
+   },
+   {
+    "label": "Pinot Noir",
+    "color": "red1",
+    "regions": []
+   },
+   {
+    "label": "Bordeaux & Syrah",
+    "color": "red4",
+    "regions": []
+   },
+   {
+    "label": "Chardonnay",
+    "color": "white1",
+    "regions": []
+   }
+  ],
+  "points": [
+   {
+    "name": "Auckland / Waiheke",
+    "lon": 174.9,
+    "lat": -36.8,
+    "color": "red4"
+   },
+   {
+    "name": "Gisborne",
+    "lon": 177.95,
+    "lat": -38.65,
+    "color": "white1",
+    "ha": "right"
+   },
+   {
+    "name": "Hawke's Bay",
+    "lon": 176.8,
+    "lat": -39.6,
+    "color": "red4",
+    "ha": "right"
+   },
+   {
+    "name": "Martinborough (Wairarapa)",
+    "lon": 175.46,
+    "lat": -41.22,
+    "color": "red1"
+   },
+   {
+    "name": "Marlborough",
+    "lon": 173.85,
+    "lat": -41.55,
+    "color": "white2"
+   },
+   {
+    "name": "Nelson",
+    "lon": 173.1,
+    "lat": -41.3,
+    "color": "white2",
+    "ha": "right"
+   },
+   {
+    "name": "North Canterbury (Waipara)",
+    "lon": 172.75,
+    "lat": -43.05,
+    "color": "red1"
+   },
+   {
+    "name": "Central Otago",
+    "lon": 169.2,
+    "lat": -45.05,
+    "color": "red1",
+    "ha": "right"
+   }
+  ],
+  "alias": {}
+ },
+ "south-africa": {
+  "title": "South Africa",
+  "subtitle": "Western Cape",
+  "bbox": [
+   17.8,
+   -34.8,
+   20.4,
+   -32.9
+  ],
+  "countries": [
+   "ZA"
+  ],
+  "focus_iso": [
+   "ZA"
+  ],
+  "inset_note": "South-western tip of Africa",
+  "cities": [
+   "Cape Town",
+   {
+    "name": "Worcester",
+    "lon": 19.44,
+    "lat": -33.65
+   }
+  ],
+  "texts": [
+   {
+    "lon": 18.1,
+    "lat": -34.35,
+    "text": "Atlantic\n(Benguela current)",
+    "size": 9.5
+   }
+  ],
+  "groups": [
+   {
+    "label": "Classic reds",
+    "color": "red4",
+    "regions": []
+   },
+   {
+    "label": "Swartland",
+    "color": "red2",
+    "regions": []
+   },
+   {
+    "label": "Cool coastal",
+    "color": "red1",
+    "regions": []
+   },
+   {
+    "label": "Sauvignon Blanc",
+    "color": "white2",
+    "regions": []
+   },
+   {
+    "label": "Constantia",
+    "color": "sweet",
+    "regions": []
+   },
+   {
+    "label": "Breede River Valley",
+    "color": "sand",
+    "regions": []
+   }
+  ],
+  "points": [
+   {
+    "name": "Stellenbosch",
+    "lon": 18.86,
+    "lat": -33.93,
+    "color": "red4"
+   },
+   {
+    "name": "Paarl",
+    "lon": 18.97,
+    "lat": -33.73,
+    "color": "red4"
+   },
+   {
+    "name": "Franschhoek",
+    "lon": 19.12,
+    "lat": -33.91,
+    "color": "red4"
+   },
+   {
+    "name": "Swartland",
+    "lon": 18.73,
+    "lat": -33.35,
+    "color": "red2"
+   },
+   {
+    "name": "Durbanville",
+    "lon": 18.65,
+    "lat": -33.83,
+    "color": "white2",
+    "ha": "right"
+   },
+   {
+    "name": "Constantia",
+    "lon": 18.42,
+    "lat": -34.03,
+    "color": "sweet",
+    "ha": "right"
+   },
+   {
+    "name": "Elgin",
+    "lon": 19.05,
+    "lat": -34.17,
+    "color": "red1"
+   },
+   {
+    "name": "Walker Bay",
+    "lon": 19.28,
+    "lat": -34.38,
+    "color": "red1"
+   },
+   {
+    "name": "Elim",
+    "lon": 19.75,
+    "lat": -34.6,
+    "color": "white2"
+   },
+   {
+    "name": "Robertson",
+    "lon": 19.88,
+    "lat": -33.8,
+    "color": "sand"
+   },
+   {
+    "name": "Tulbagh",
+    "lon": 19.14,
+    "lat": -33.28,
+    "color": "red2"
+   }
+  ],
+  "alias": {}
+ },
+ "chile-argentina": {
+  "title": "Chile & Argentina",
+  "subtitle": "On both sides of the Andes",
+  "bbox": [
+   -75.5,
+   -40.5,
+   -64.0,
+   -25.0
+  ],
+  "countries": [
+   "CL",
+   "AR"
+  ],
+  "focus_iso": [
+   "CL",
+   "AR"
+  ],
+  "inset": false,
+  "cities": [
+   "Santiago"
+  ],
+  "texts": [
+   {
+    "lon": -74.2,
+    "lat": -37.8,
+    "text": "Pacific\n(Humboldt current)",
+    "size": 9.5
+   },
+   {
+    "lon": -69.9,
+    "lat": -28.6,
+    "text": "A n d e s",
+    "size": 12,
+    "rotation": 88
+   }
+  ],
+  "groups": [
+   {
+    "label": "Chile: cool coastal",
+    "color": "white2",
+    "regions": []
+   },
+   {
+    "label": "Chile: Central Valley",
+    "color": "red4",
+    "regions": []
+   },
+   {
+    "label": "Chile: south",
+    "color": "red1",
+    "regions": []
+   },
+   {
+    "label": "Argentina: Mendoza",
+    "color": "red2",
+    "regions": []
+   },
+   {
+    "label": "Argentina: Salta",
+    "color": "white1",
+    "regions": []
+   },
+   {
+    "label": "Argentina: Patagonia",
+    "color": "red3",
+    "regions": []
+   }
+  ],
+  "points": [
+   {
+    "name": "Elqui",
+    "lon": -70.9,
+    "lat": -30.0,
+    "color": "white2",
+    "ha": "right"
+   },
+   {
+    "name": "Limarí",
+    "lon": -71.3,
+    "lat": -30.6,
+    "color": "white2",
+    "ha": "right"
+   },
+   {
+    "name": "Aconcagua",
+    "lon": -70.8,
+    "lat": -32.8,
+    "color": "red4",
+    "ha": "right"
+   },
+   {
+    "name": "Casablanca",
+    "lon": -71.4,
+    "lat": -33.3,
+    "color": "white2",
+    "ha": "right"
+   },
+   {
+    "name": "Leyda",
+    "lon": -71.6,
+    "lat": -33.62,
+    "color": "white2",
+    "ha": "right"
+   },
+   {
+    "name": "Maipo",
+    "lon": -70.7,
+    "lat": -33.7,
+    "color": "red4"
+   },
+   {
+    "name": "Colchagua",
+    "lon": -71.3,
+    "lat": -34.62,
+    "color": "red4",
+    "ha": "right"
+   },
+   {
+    "name": "Maule",
+    "lon": -71.6,
+    "lat": -35.6,
+    "color": "red1",
+    "ha": "right"
+   },
+   {
+    "name": "Itata",
+    "lon": -72.3,
+    "lat": -36.4,
+    "color": "red1",
+    "ha": "right"
+   },
+   {
+    "name": "Bío Bío",
+    "lon": -72.3,
+    "lat": -37.25,
+    "color": "red1",
+    "ha": "right"
+   },
+   {
+    "name": "Salta (Cafayate)",
+    "lon": -65.97,
+    "lat": -26.07,
+    "color": "white1"
+   },
+   {
+    "name": "San Juan",
+    "lon": -68.55,
+    "lat": -31.55,
+    "color": "red2"
+   },
+   {
+    "name": "Mendoza (Luján de Cuyo)",
+    "lon": -68.9,
+    "lat": -33.05,
+    "color": "red2"
+   },
+   {
+    "name": "Uco Valley",
+    "lon": -69.2,
+    "lat": -33.6,
+    "color": "red2"
+   },
+   {
+    "name": "San Rafael",
+    "lon": -68.33,
+    "lat": -34.62,
+    "color": "red2"
+   },
+   {
+    "name": "Patagonia (Río Negro, Neuquén)",
+    "lon": -67.8,
+    "lat": -38.95,
+    "color": "red3"
+   }
+  ],
+  "alias": {}
+ }
+}
